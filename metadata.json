@@ -1,0 +1,6 @@
+{
+  "name": "Shen API",
+  "description": "Single-spec Shen compiler and two-tier runtime combining OpenResty LuaJIT edge validation with a shen-jit Datalog and SQLite WAL core.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
